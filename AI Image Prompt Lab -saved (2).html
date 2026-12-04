@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr" class="bg-black text-yellow-400">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Generated Image by Dr Karima Tekaya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            yellow: '#FACC15',
+                            dark: '#000000',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #000000;
+            color: #FACC15;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .image-container img {
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.6s ease;
+        }
+        .image-container:hover img {
+            transform: scale(1.03);
+            filter: brightness(1.1);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased">
+
+    <!-- Header -->
+    <header class="py-16 px-6 text-center">
+        <h1 class="text-4xl md:text-6xl font-bold tracking-tighter uppercase italic">
+            AI Generated Image by Dr Karima Tekaya
+        </h1>
+        <div class="w-24 h-1 bg-yellow-400 mx-auto mt-8"></div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="flex-grow container mx-auto px-6 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
+            <!-- Grid Items -->
+            <div class="image-container overflow-hidden rounded-sm shadow-2xl">
+                <img src='https://opal.google/board/blobs/c164f201-7ec8-42b7-819c-decf365414f7' alt='media_1' class="w-full h-full object-cover aspect-[3/4]" />
+            </div>
+            <div class="image-container overflow-hidden rounded-sm shadow-2xl">
+                <img src='https://opal.google/board/blobs/69515a36-2077-4275-939c-87ecea23b53e' alt='media_2' class="w-full h-full object-cover aspect-[3/4]" />
+            </div>
+            <div class="image-container overflow-hidden rounded-sm shadow-2xl">
+                <img src='https://opal.google/board/blobs/5dc4336d-193d-40ad-8ae8-d11d7644ad9b' alt='media_3' class="w-full h-full object-cover aspect-[3/4]" />
+            </div>
+            <div class="image-container overflow-hidden rounded-sm shadow-2xl">
+                <img src='https://opal.google/board/blobs/2f162576-241e-40c2-bed4-76b956f60574' alt='media_4' class="w-full h-full object-cover aspect-[3/4]" />
+            </div>
+            <div class="image-container overflow-hidden rounded-sm shadow-2xl">
+                <img src='https://opal.google/board/blobs/c2a1ba9e-ae8e-41e4-b393-e2f7cfddd123' alt='media_5' class="w-full h-full object-cover aspect-[3/4]" />
+            </div>
+            <div class="image-container overflow-hidden rounded-sm shadow-2xl">
+                <img src='https://opal.google/board/blobs/70a590fe-bc2f-4405-9302-ce6c78daf23e' alt='media_6' class="w-full h-full object-cover aspect-[3/4]" />
+            </div>
+            <div class="image-container overflow-hidden rounded-sm shadow-2xl">
+                <img src='https://opal.google/board/blobs/44289228-c03b-47f3-80eb-ebae3fcf9724' alt='media_7' class="w-full h-full object-cover aspect-[3/4]" />
+            </div>
+            <div class="image-container overflow-hidden rounded-sm shadow-2xl">
+                <img src='https://opal.google/board/blobs/a57f42c8-468e-4508-89a8-2b0921adf772' alt='media_8' class="w-full h-full object-cover aspect-[3/4]" />
+            </div>
+            <div class="image-container overflow-hidden rounded-sm shadow-2xl">
+                <img src='https://opal.google/board/blobs/bac6981d-dba6-415e-94a8-a3e17c758ecd' alt='media_9' class="w-full h-full object-cover aspect-[3/4]" />
+            </div>
+            <div class="image-container overflow-hidden rounded-sm shadow-2xl">
+                <img src='https://opal.google/board/blobs/c164f201-7ec8-42b7-819c-decf365414f70' alt='media_10' class="w-full h-full object-cover aspect-[3/4]" />
+            </div>
+            <div class="image-container overflow-hidden rounded-sm shadow-2xl col-span-1 md:col-span-2 lg:col-span-3">
+                <img src='https://opal.google/board/blobs/c164f201-7ec8-42b7-819c-decf365414f71' alt='media_11' class="w-full h-auto object-cover max-h-[80vh]" />
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 text-center text-sm uppercase tracking-widest opacity-60">
+        <p>Synchronisation terminée</p>
+    </footer>
+
+</body>
+</html>
